@@ -1,3 +1,6 @@
+#3.Implement ReLU activation function in a Multi-Layer
+#Perceptron (MLP) to classify loan applications as approved or rejected based on applicant data. 
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder, StandardScaler
